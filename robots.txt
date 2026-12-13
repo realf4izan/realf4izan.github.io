@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realf4izan.cv/sitemap.xml
+
+
