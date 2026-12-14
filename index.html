@@ -4,9 +4,18 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Faizan Khan (realf4izan), credited as Faizan Baloch — Independent Security Researcher with 3 credited CVEs via Patchstack and Wordfence, specialising in WordPress plugin security and responsible disclosure. realf4izan.cv" />
+<meta name="description" content="Faizan Khan (realf4izan), credited as Faizan Baloch — Independent Security Researcher with 3 credited CVEs via Patchstack and Wordfence, 20 lab-confirmed findings and 50+ responsible disclosures across 180+ audited WordPress plugins. realf4izan.cv" />
+<link rel="canonical" href="https://realf4izan.cv/" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="author" content="Faizan Khan" />
+<meta name="keywords" content="Faizan Khan, Faizan Baloch, realf4izan, bug bounty hunter, security researcher, WordPress plugin security, Patchstack, Wordfence, CVE, responsible disclosure" />
+<meta property="og:site_name" content="realf4izan.cv" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Faizan Khan — Independent Security Researcher" />
+<meta name="twitter:description" content="3 credited CVEs, 20 lab-confirmed findings, 50+ reports sent, 180+ WordPress plugins checked. Bug bounty and responsible disclosure." />
 <meta property="og:title" content="Faizan Khan — Independent Security Researcher" />
-<meta property="og:description" content="3 credited CVEs (2 via Patchstack, 1 via Wordfence). WordPress plugin security, lab-verified reports, vendor-first responsible disclosure." />
+<meta property="og:description" content="3 credited CVEs, 20 lab-confirmed findings, 50+ reports sent, 180+ plugins checked. WordPress plugin security, lab-verified reports, vendor-first responsible disclosure." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://realf4izan.cv" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d0f'/%3E%3Cpath d='M32 10l16 6v14c0 11-7 19-16 24C23 49 16 41 16 30V16z' fill='none' stroke='%2343d99a' stroke-width='4'/%3E%3Cpath d='M24 32l6 6 11-12' fill='none' stroke='%2343d99a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
@@ -15,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Faizan Khan","alternateName":"realf4izan","jobTitle":"Independent Security Researcher","url":"https://realf4izan.cv","email":"mailto:realf4izan@gmail.com","sameAs":["https://github.com/realf4izan","https://www.instagram.com/real_f4izan"],"knowsAbout":["WordPress plugin security","Broken access control","Privilege escalation","Cross-site scripting","Responsible disclosure"]}
+{"@context":"https://schema.org","@type":"Person","name":"Faizan Khan","alternateName":["realf4izan","Faizan Baloch"],"jobTitle":"Independent Security Researcher","url":"https://realf4izan.cv","email":"mailto:realf4izan@gmail.com","sameAs":["https://github.com/realf4izan","https://www.instagram.com/real_f4izan"],"knowsAbout":["WordPress plugin security","Broken access control","Privilege escalation","Cross-site scripting","Responsible disclosure","Bug bounty"]}
 </script>
 <style>
   :root{
@@ -167,6 +176,39 @@
   .subhead{margin:52px 0 0;font-size:13px;font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
   .work-grid.tight{margin-top:20px}
 
+  /* track record */
+  .tally{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+  .tally-card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));padding:28px 26px}
+  .tally-card b{display:block;font-size:clamp(36px,4.6vw,50px);font-weight:900;letter-spacing:-.035em;line-height:1}
+  .tally-card b em{font-style:normal;color:var(--accent)}
+  .tally-card h3{margin:14px 0 6px;font-size:16px;font-weight:800;letter-spacing:-.01em}
+  .tally-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+  .findings{margin-top:20px;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,var(--panel),var(--panel2))}
+  .findings-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 26px;border-bottom:1px solid var(--line);background:rgba(67,217,154,.05)}
+  .findings-head strong{font-size:16px;font-weight:900;letter-spacing:-.01em}
+  .findings-head span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+  .finding{display:grid;grid-template-columns:1.2fr 1fr auto;gap:16px;align-items:center;padding:17px 26px;border-bottom:1px solid var(--line)}
+  .finding:last-child{border-bottom:none}
+  .finding h3{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.015em;line-height:1.3}
+  .finding h3 small{display:block;color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;margin-top:3px}
+  .finding .fcls{color:var(--muted);font-size:14.5px}
+  .fstatus{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;padding:6px 11px;border-radius:999px;white-space:nowrap;border:1px solid var(--line2);color:var(--muted)}
+  .fstatus.sent{color:var(--accent);border-color:rgba(67,217,154,.38);background:var(--accent-dim)}
+  .fstatus.review{color:var(--amber);border-color:rgba(232,180,74,.38);background:var(--amber-dim)}
+  .credits{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+  .credit{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:26px}
+  .credit h3{margin:0 0 8px;font-size:17px;font-weight:900;letter-spacing:-.015em}
+  .credit p{margin:0;color:var(--muted);font-size:15px}
+  .credit p strong{color:var(--text)}
+  @media (max-width:980px){.tally{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){
+    .tally{grid-template-columns:1fr}
+    .credits{grid-template-columns:1fr}
+    .finding{grid-template-columns:1fr;gap:6px;padding:16px 20px}
+    .fstatus{justify-self:start}
+    .findings-head{padding:18px 20px}
+  }
+
   /* tools */
   .tools{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
   .tool{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));padding:32px;display:flex;flex-direction:column;transition:border-color .2s}
@@ -314,6 +356,7 @@
     </a>
     <nav class="links" aria-label="Sections">
       <a href="#work">Work</a>
+      <a href="#record">Record</a>
       <a href="#expertise">Expertise</a>
       <a href="#tools">Tools</a>
       <a href="#policy">Disclosure</a>
@@ -334,7 +377,7 @@
           <h1>Faizan Khan
             <span class="role">Independent <span class="serif">security researcher</span></span>
           </h1>
-          <p class="lede">I find the flaws that put real users at risk — <strong>stored XSS, broken access control, privilege escalation and payment logic bugs</strong> — prove them in an isolated lab, and report them privately so vendors can patch before anyone gets hurt. <strong>3 credited CVEs</strong> so far, specialising in <strong>WordPress plugin security</strong>.</p>
+          <p class="lede">I find the flaws that put real users at risk — <strong>stored XSS, broken access control, privilege escalation and payment logic bugs</strong> — prove them in an isolated lab, and report them privately so vendors can patch before anyone gets hurt. <strong>3 credited CVEs</strong> and <strong>20 lab-confirmed findings</strong> across <strong>180+ plugins checked</strong>, specialising in <strong>WordPress plugin security</strong>.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#work">View validated work
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -366,6 +409,9 @@
             <div class="row"><dt>Credited CVEs</dt><dd>3 — Patchstack &amp; Wordfence</dd></div>
             <div class="row"><dt>Patchstack rank</dt><dd>#34 worldwide · Dec 2026</dd></div>
             <div class="row"><dt>Patchstack-validated</dt><dd>4 reports</dd></div>
+            <div class="row"><dt>Plugins checked</dt><dd>180+ audited · Dec 2026</dd></div>
+            <div class="row"><dt>Findings</dt><dd>20 lab-confirmed</dd></div>
+            <div class="row"><dt>Reports sent</dt><dd>50+ disclosures</dd></div>
             <div class="row"><dt>Disclosure</dt><dd>Vendor-first, private</dd></div>
             <div class="row"><dt>Contact</dt><dd><a href="mailto:realf4izan@gmail.com">realf4izan@gmail.com</a></dd></div>
           </dl>
@@ -376,9 +422,9 @@
       <div class="stats">
         <div class="stat"><b><em>#34</em></b><span>Patchstack researcher rank worldwide — December 2026</span></div>
         <div class="stat"><b>3</b><span>Credited CVEs — 2 via Patchstack, 1 via Wordfence, finder credit “Faizan Baloch”</span></div>
-        <div class="stat"><b>4</b><span>Patchstack-validated reports, including a High-severity privilege escalation</span></div>
-        <div class="stat"><b>40<em>+</em></b><span>Responsible disclosures sent directly to vendors and platforms</span></div>
-        <div class="stat"><b>180<em>+</em></b><span>WordPress plugins audited in the December 2026 research cycle</span></div>
+        <div class="stat"><b>20</b><span>Lab-confirmed findings — every one reproduced with controlled accounts before reporting</span></div>
+        <div class="stat"><b>50<em>+</em></b><span>Responsible disclosure reports sent directly to vendors and platforms</span></div>
+        <div class="stat"><b>180<em>+</em></b><span>WordPress plugins checked in the December 2026 research cycle</span></div>
       </div>
     </div>
   </div>
@@ -420,7 +466,7 @@
           <div class="sec-label">02 — VALIDATED WORK</div>
           <h2>Findings that held up<br />to <span class="serif">independent review.</span></h2>
         </div>
-        <p class="sec-intro">Three publicly credited CVEs, plus two December reports validated by Patchstack and moving through vendor disclosure.</p>
+        <p class="sec-intro">Three publicly credited CVEs, plus two December reports validated by Patchstack and moving through vendor disclosure. Full totals are in the track record below.</p>
       </div>
 
 
@@ -491,15 +537,155 @@
     </div>
   </section>
 
+  <!-- TRACK RECORD -->
+  <section id="record">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-label">03 — TRACK RECORD · DECEMBER 2026</div>
+          <h2>Checked, found,<br /><span class="serif">reported.</span></h2>
+        </div>
+        <p class="sec-intro">The full December 2026 tally: everything checked, everything confirmed in the lab, and where each report stands. Classes only — exploit details stay with the vendors until patches ship.</p>
+      </div>
+
+      <div class="tally">
+        <div class="tally-card reveal">
+          <b>180<em>+</em></b>
+          <h3>Total checked</h3>
+          <p>WordPress plugins audited in the December cycle — source review, handler mapping and lab testing. Clean results count too: hardened plugins were documented and closed, not reported.</p>
+        </div>
+        <div class="tally-card reveal">
+          <b>20</b>
+          <h3>Total found</h3>
+          <p>Lab-confirmed vulnerabilities, each reproduced in an isolated lab with controlled accounts and positive / negative controls before any report was written.</p>
+        </div>
+        <div class="tally-card reveal">
+          <b>50<em>+</em></b>
+          <h3>Reports sent</h3>
+          <p>Responsible disclosures delivered to vendors and platforms — 30+ direct vendor reports in 11–12 December alone, with the rest across Patchstack, Wordfence and vendor security contacts.</p>
+        </div>
+        <div class="tally-card reveal">
+          <b>3 <em>+ 4</em></b>
+          <h3>CVEs &amp; validations</h3>
+          <p>3 credited CVEs published (2 via Patchstack, 1 via Wordfence) and 4 reports validated by Patchstack, including a High-severity privilege escalation.</p>
+        </div>
+      </div>
+
+      <div class="findings reveal" aria-label="December 2026 lab-confirmed findings">
+        <div class="findings-head">
+          <strong>December 2026 — lab-confirmed findings reported to vendors</strong>
+          <span>CLASS &amp; STATUS ONLY · DETAILS WITH VENDORS</span>
+        </div>
+        <div class="finding">
+          <h3>WP Travel <small>v12.2.1</small></h3>
+          <span class="fcls">Unauthenticated payment bypass</span>
+          <span class="fstatus review">Vendor investigating</span>
+        </div>
+        <div class="finding">
+          <h3>Rox Appointment Booking <small>v1.3.7 · Wpmet</small></h3>
+          <span class="fcls">Unauthenticated payment-method bypass</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>WP Project Manager <small>v4.1.2 · WeDevs</small></h3>
+          <span class="fcls">Subscriber broken access control</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Estatik</h3>
+          <span class="fcls">Subscriber access to unpublished properties</span>
+          <span class="fstatus sent">Vendor confirmed receipt</span>
+        </div>
+        <div class="finding">
+          <h3>Payoneer Checkout <small>v4.0.1</small></h3>
+          <span class="fcls">Payment-flow flaw — lab-confirmed</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Creator LMS <small>v1.2.26</small></h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Pie Register <small>v4.0.0.1</small></h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>MotoPress plugin</h3>
+          <span class="fcls">Payment bypass</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Checkout Fees for WooCommerce <small>v3.3.0 · Tyche</small></h3>
+          <span class="fcls">Gateway-discount mismatch</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>LightStart <small>v2.6.27</small></h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Brizy <small>v2.8.27</small></h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>AMP for WP <small>v1.1.23</small></h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Midtrans payment plugin</h3>
+          <span class="fcls">Payment-flow flaw — lab-confirmed</span>
+          <span class="fstatus sent">Reported</span>
+        </div>
+        <div class="finding">
+          <h3>Cashfree payment plugin</h3>
+          <span class="fcls">Cash-on-delivery payment bypass</span>
+          <span class="fstatus">Report prepared</span>
+        </div>
+        <div class="finding">
+          <h3>Related Posts plugin</h3>
+          <span class="fcls">Lab-confirmed vulnerability</span>
+          <span class="fstatus">Report prepared</span>
+        </div>
+      </div>
+
+      <h3 class="subhead reveal">Credits &amp; recognition</h3>
+      <div class="credits">
+        <article class="credit reveal">
+          <h3>Pi Web Solution — public changelog credit</h3>
+          <p>The <strong>Pi Web Solution v1.2.63</strong> changelog publicly credits <strong>Faizan Khan</strong> for a reported security fix.</p>
+        </article>
+        <article class="credit reveal">
+          <h3>Acadlix — fix confirmed, credit coming</h3>
+          <p>Acadlix support confirmed the reported issue is being fixed, with <strong>researcher credit in the upcoming update</strong>.</p>
+        </article>
+        <article class="credit reveal">
+          <h3>Patchstack — rank #34 worldwide</h3>
+          <p>Ranked <strong>#34 on Patchstack's researcher leaderboard</strong> for December 2026, with 4 validated reports and 2 CVEs issued through Patchstack's CNA.</p>
+        </article>
+        <article class="credit reveal">
+          <h3>Vendor acknowledgements</h3>
+          <p>Further fixes acknowledged directly by vendors this cycle — including <strong>WPFunnels</strong> (fix confirmed) and a release-notes credit offered by the <strong>Invite Anyone</strong> maintainer.</p>
+        </article>
+      </div>
+
+      <p class="work-note reveal"><strong>Honest outcomes:</strong> not every report lands — this cycle also closed 2 duplicates and 2 reports assessed as working-as-designed or out of scope. They are counted in “checked”, never in “found”.</p>
+    </div>
+  </section>
+
   <!-- INDEPENDENT DISCLOSURES -->
   <section id="disclosures">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">03 — INDEPENDENT DISCLOSURES</div>
+          <div class="sec-label">04 — INDEPENDENT DISCLOSURES</div>
           <h2>Recent disclosure<br /><span class="serif">areas.</span></h2>
         </div>
-        <p class="sec-intro">40+ responsible disclosures sent directly to vendors and platforms. The most recent cycle alone covered 180+ audited plugins. Vendors are not named and details are withheld while disclosure is in progress.</p>
+        <p class="sec-intro">50+ responsible disclosures sent directly to vendors and platforms. The most recent cycle alone covered 180+ checked plugins and produced 20 lab-confirmed findings. Only the vulnerability class is shown publicly — full technical details stay with each vendor while disclosure is in progress.</p>
       </div>
 
       <div class="areas">
@@ -544,7 +730,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">04 — EXPERTISE</div>
+          <div class="sec-label">05 — EXPERTISE</div>
           <h2>What I <span class="serif">test.</span></h2>
         </div>
         <p class="sec-intro">Manual, hypothesis-driven testing of the boundaries that matter: who can do what, to whose data, and at what price.</p>
@@ -591,7 +777,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">05 — OPEN SOURCE</div>
+          <div class="sec-label">06 — OPEN SOURCE</div>
           <h2>Tools I build<br />and <span class="serif">hunt with.</span></h2>
         </div>
         <p class="sec-intro">Public tooling from the same workflow behind the findings above — audit the authorization surface first, then prove impact by hand.</p>
@@ -620,7 +806,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">06 — METHODOLOGY</div>
+          <div class="sec-label">07 — METHODOLOGY</div>
           <h2>Lab-verified,<br />every <span class="serif">single time.</span></h2>
         </div>
         <p class="sec-intro">No production probing, no scanner-only reports. A finding is only a finding when it survives controlled proof.</p>
@@ -661,7 +847,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">07 — RESPONSIBLE DISCLOSURE</div>
+          <div class="sec-label">08 — RESPONSIBLE DISCLOSURE</div>
           <h2>My disclosure<br /><span class="serif">policy.</span></h2>
         </div>
       </div>
@@ -705,7 +891,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">08 — CONTACT</div>
+          <div class="sec-label">09 — CONTACT</div>
           <h2>Vendor, program,<br />or product to <span class="serif">review?</span></h2>
         </div>
       </div>
