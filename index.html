@@ -1,983 +1,146 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="dark" />
-<meta name="description" content="Faizan Khan (realf4izan), credited as Faizan Baloch — Independent Security Researcher with 5 credited CVEs via Patchstack and Wordfence, 101 lab-confirmed findings and 82 reports submitted, from 8,513+ targets screened across WordPress plugins, SDKs and security programs. realf4izan.cv" />
-<link rel="canonical" href="https://realf4izan.cv/" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-<meta name="author" content="Faizan Khan" />
-<meta name="keywords" content="Faizan Khan, Faizan Baloch, realf4izan, bug bounty hunter, security researcher, WordPress plugin security, Patchstack, Wordfence, CVE, responsible disclosure" />
-<meta property="og:site_name" content="realf4izan.cv" />
-<meta property="og:locale" content="en_US" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Faizan Khan — Independent Security Researcher" />
-<meta name="twitter:description" content="5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted, 8,513+ targets screened. Bug bounty and responsible disclosure." />
-<meta property="og:title" content="Faizan Khan — Independent Security Researcher" />
-<meta property="og:description" content="5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted, 8,513+ targets screened. WordPress plugin security, lab-verified reports, vendor-first responsible disclosure." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://realf4izan.cv" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d0f'/%3E%3Cpath d='M32 10l16 6v14c0 11-7 19-16 24C23 49 16 41 16 30V16z' fill='none' stroke='%2343d99a' stroke-width='4'/%3E%3Cpath d='M24 32l6 6 11-12' fill='none' stroke='%2343d99a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Faizan Khan (realf4izan), credited as Faizan Baloch — Independent Security Researcher, Patchstack global rank #18, with 5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted and 8,513+ targets screened.">
+<link rel="canonical" href="https://realf4izan.cv/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Faizan Khan">
+<meta name="keywords" content="Faizan Khan, Faizan Baloch, realf4izan, Patchstack rank 18, bug bounty, security researcher, WordPress plugin security, CVE, responsible disclosure">
+<meta property="og:site_name" content="realf4izan.cv">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Faizan Khan — Independent Security Researcher">
+<meta property="og:description" content="Patchstack global rank #18 · 5 credited CVEs · 101 lab-confirmed findings · 82 reports submitted · 8,513+ targets screened.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://realf4izan.cv/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Faizan Khan — Independent Security Researcher">
+<meta name="twitter:description" content="Patchstack global rank #18 · 5 credited CVEs · 101 lab-confirmed findings · 82 reports submitted · 8,513+ targets screened.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306101c'/%3E%3Cpath d='M32 10l16 6v14c0 11-7 19-16 24C23 49 16 41 16 30V16z' fill='none' stroke='%2343d99a' stroke-width='4'/%3E%3C/svg%3E">
 <title>Faizan Khan — Independent Security Researcher | realf4izan.cv</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Faizan Khan","alternateName":["realf4izan","Faizan Baloch"],"jobTitle":"Independent Security Researcher","url":"https://realf4izan.cv","email":"mailto:realf4izan@gmail.com","sameAs":["https://github.com/realf4izan","https://www.instagram.com/real_f4izan"],"knowsAbout":["WordPress plugin security","Broken access control","Privilege escalation","Cross-site scripting","Responsible disclosure","Bug bounty"]}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Faizan Khan","alternateName":["realf4izan","Faizan Baloch"],"jobTitle":"Independent Security Researcher","description":"Patchstack global rank #18. 5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted, 8,513+ targets screened.","url":"https://realf4izan.cv/","email":"mailto:realf4izan@gmail.com","sameAs":["https://github.com/realf4izan","https://patchstack.com/database/researcher/realf4izan/"]}</script>
 <style>
-  :root{
-    --bg:#090c0e; --bg2:#0d1114; --panel:#10161a; --panel2:#0c1013;
-    --line:rgba(235,242,238,.10); --line2:rgba(235,242,238,.20);
-    --text:#eef3f0; --muted:#a3b0a9; --faint:#728179;
-    --accent:#43d99a; --accent2:#5ce6ac; --accent-dim:rgba(67,217,154,.11);
-    --amber:#e8b44a; --amber-dim:rgba(232,180,74,.10);
-    --radius:20px; --max:1180px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:"Archivo",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  ::selection{background:var(--accent);color:#06110c}
-  a{color:inherit}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-  .serif{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:500;color:var(--accent);letter-spacing:-.01em}
-  svg.ic{width:18px;height:18px;flex:0 0 18px}
-
-  /* nav */
-  header{position:sticky;top:0;z-index:50;background:rgba(9,12,14,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;min-width:0}
-  .mark{width:38px;height:38px;flex:0 0 38px;border:1px solid rgba(67,217,154,.45);border-radius:11px;display:grid;place-items:center;background:var(--accent-dim)}
-  .mark svg{width:21px;height:21px;color:var(--accent)}
-  .brand-text{line-height:1.18;min-width:0}
-  .brand-text strong{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
-  .brand-text span{display:block;font-size:12.5px;color:var(--accent);font-family:"IBM Plex Mono",monospace}
-  nav.links{display:flex;gap:2px;align-items:center}
-  nav.links a{text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:10px 13px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;transition:color .2s,background .2s}
-  nav.links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
-  nav.links a.cta{color:#06110c;background:var(--accent);font-weight:800;margin-left:8px;padding:10px 19px}
-  nav.links a.cta:hover{background:var(--accent2);color:#06110c}
-
-  /* hero */
-  .hero{position:relative;padding:76px 0 0;border-bottom:1px solid var(--line);overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to right,rgba(235,242,238,.032) 1px,transparent 1px);background-size:calc(100%/6) 100%;mask-image:linear-gradient(to bottom,black 50%,transparent 96%);-webkit-mask-image:linear-gradient(to bottom,black 50%,transparent 96%)}
-  .hero::after{content:"";position:absolute;width:560px;height:560px;right:-180px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(67,217,154,.13),transparent 65%);pointer-events:none}
-  .hero .wrap{position:relative;z-index:1}
-  .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:start}
-  .status{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);border-radius:999px;padding:8px 15px 8px 12px;font-size:13px;font-weight:600;color:var(--muted);background:rgba(255,255,255,.02)}
-  .status i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 8px;animation:pulse 2.4s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(67,217,154,.45)}70%{box-shadow:0 0 0 8px rgba(67,217,154,0)}100%{box-shadow:0 0 0 0 rgba(67,217,154,0)}}
-  h1{margin:28px 0 0;font-size:clamp(54px,8.6vw,102px);line-height:.96;font-weight:900;letter-spacing:-.04em}
-  h1 .role{display:block;font-size:.46em;line-height:1.12;letter-spacing:-.02em;font-weight:800;margin-top:16px;color:var(--text)}
-  h1 .role .serif{font-size:1.08em}
-  .lede{margin:26px 0 0;max-width:640px;font-size:clamp(17px,2.3vw,19.5px);color:var(--muted);line-height:1.68}
-  .lede strong{color:var(--text);font-weight:700}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:999px;font-weight:800;font-size:15.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:background .2s,border-color .2s,transform .15s}
-  .btn:active{transform:scale(.98)}
-  .btn-primary{background:var(--accent);color:#06110c}
-  .btn-primary:hover{background:var(--accent2)}
-  .btn-ghost{background:transparent;color:var(--text);border-color:var(--line2)}
-  .btn-ghost:hover{border-color:rgba(235,242,238,.45);background:rgba(255,255,255,.03)}
-  .btn svg{width:17px;height:17px}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--faint)}
-  .hero-meta b{color:var(--muted);font-weight:500}
-
-  /* profile dossier card */
-  .dossier{border:1px solid var(--line2);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));overflow:hidden}
-  .dossier-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
-  .dossier-head .who{display:flex;align-items:center;gap:13px;min-width:0}
-  .avatar{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:var(--accent);color:#06110c;display:grid;place-items:center;font-weight:900;font-size:17px;letter-spacing:-.02em}
-  .dossier-head strong{display:block;font-size:16.5px;font-weight:800;line-height:1.25}
-  .dossier-head small{display:block;color:var(--muted);font-size:13px}
-  .verified{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);background:var(--accent-dim);border:1px solid rgba(67,217,154,.35);padding:6px 10px;border-radius:999px;white-space:nowrap}
-  .verified svg{width:13px;height:13px}
-  .dossier dl{margin:0;padding:8px 22px 14px}
-  .dossier .row{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-  .dossier .row:last-child{border-bottom:none}
-  .dossier dt{color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding-top:3px;white-space:nowrap}
-  .dossier dd{margin:0;font-weight:700;text-align:right}
-  .dossier dd a{color:var(--accent);text-decoration:none}
-  .dossier dd a:hover{text-decoration:underline}
-  .dossier-foot{padding:16px 22px;border-top:1px solid var(--line);background:rgba(67,217,154,.05);font-size:14px;color:var(--muted);line-height:1.55}
-  .dossier-foot strong{color:var(--text)}
-
-  .stats{display:grid;grid-template-columns:repeat(5,1fr);margin-top:64px;border-top:1px solid var(--line)}
-  .stat{padding:28px 28px 34px 0}
-  .stat + .stat{padding-left:28px;border-left:1px solid var(--line)}
-  .stat b{display:block;font-size:clamp(34px,5vw,48px);font-weight:900;letter-spacing:-.035em;line-height:1}
-  .stat b em{font-style:normal;color:var(--accent)}
-  .stat span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.55;max-width:280px}
-
-  /* sections */
-  section{padding:82px 0;border-bottom:1px solid var(--line)}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-  .sec-label{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--accent);letter-spacing:.07em;margin-bottom:14px}
-  h2{margin:0;font-size:clamp(32px,5vw,50px);font-weight:900;letter-spacing:-.035em;line-height:1.06}
-  .sec-intro{color:var(--muted);max-width:460px;margin:0;font-size:16px}
-
-  /* about */
-  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;margin-top:42px}
-  .about-grid p{margin:0 0 20px;color:var(--muted);font-size:17.5px}
-  .about-grid p strong{color:var(--text)}
-  .principles{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:26px}
-  .principles h3{margin:0 0 8px;font-size:12.5px;font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
-  .principles ul{list-style:none;margin:0;padding:0}
-  .principles li{display:flex;gap:11px;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:600;line-height:1.5}
-  .principles li:first-of-type{border-top:none}
-  .principles li svg{width:18px;height:18px;flex:0 0 18px;color:var(--accent);margin-top:3px}
-
-  /* validated work */
-  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-  .case{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));padding:32px;display:flex;flex-direction:column;transition:border-color .2s}
-  .case:hover{border-color:rgba(67,217,154,.4)}
-  .case-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}
-  .case-num{font-family:"IBM Plex Mono",monospace;color:var(--faint);font-size:13px}
-  .badge{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:12.5px;font-weight:800;padding:7px 13px;border-radius:999px}
-  .badge svg{width:14px;height:14px}
-  .badge-valid{background:var(--accent-dim);color:var(--accent);border:1px solid rgba(67,217,154,.38)}
-  .badge-disclosure{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(232,180,74,.38)}
-  .severity{display:inline-flex;align-items:center;gap:7px;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin-bottom:12px}
-  .severity i{width:8px;height:8px;border-radius:2px;background:var(--amber);flex:0 0 8px}
-  .severity i.med{background:var(--accent)}
-  .case h3{margin:0;font-size:clamp(23px,3vw,29px);font-weight:900;letter-spacing:-.025em;line-height:1.2}
-  .case h3 .vendor{display:block;color:var(--muted);font-weight:700;font-size:.72em;margin-top:5px;letter-spacing:-.01em}
-  .case p{margin:16px 0 0;color:var(--muted);font-size:16px;flex:1}
-  .case-facts{margin:24px 0 0;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
-  .case-facts div span{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:3px}
-  .case-facts div strong{font-size:14.5px;font-weight:700}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-  .tag{font-family:"IBM Plex Mono",monospace;font-size:11.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--muted)}
-  .work-note{margin-top:24px;color:var(--faint);font-size:14.5px;max-width:760px}
-  .work-note strong{color:var(--muted)}
-
-  /* CVE ledger */
-  .ledger{margin-top:44px;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,var(--panel),var(--panel2))}
-  .ledger-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 26px;border-bottom:1px solid var(--line);background:rgba(67,217,154,.05)}
-  .ledger-head strong{font-size:16px;font-weight:900;letter-spacing:-.01em}
-  .ledger-head span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
-  .cve{display:grid;grid-template-columns:1.15fr 1fr auto auto;gap:18px;align-items:center;padding:24px 26px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}
-  .cve:last-child{border-bottom:none}
-  .cve:hover{background:rgba(255,255,255,.025)}
-  .cve-id{font-family:"IBM Plex Mono",monospace;font-size:14.5px;font-weight:600;color:var(--accent);word-break:break-all}
-  .cve h3{margin:5px 0 0;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.3}
-  .cve .cls{color:var(--muted);font-size:14.5px}
-  .cve .cls small{display:block;color:var(--faint);font-size:12.5px;margin-top:2px}
-  .cvss{text-align:center;border:1px solid rgba(232,180,74,.4);background:var(--amber-dim);border-radius:14px;padding:10px 16px;min-width:86px}
-  .cvss b{display:block;font-size:22px;font-weight:900;color:var(--amber);line-height:1.1;letter-spacing:-.02em}
-  .cvss span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.07em;color:var(--muted)}
-  .cve-arrow{width:40px;height:40px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;color:var(--muted)}
-  .cve-arrow svg{width:16px;height:16px}
-  .ledger-foot{padding:16px 26px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-  .ledger-foot a{color:var(--accent);font-weight:700;text-decoration:none}
-  .ledger-foot a:hover{text-decoration:underline}
-  .subhead{margin:52px 0 0;font-size:13px;font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
-  .work-grid.tight{margin-top:20px}
-
-  /* track record */
-  .tally{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
-  .tally-card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));padding:28px 26px}
-  .tally-card b{display:block;font-size:clamp(36px,4.6vw,50px);font-weight:900;letter-spacing:-.035em;line-height:1}
-  .tally-card b em{font-style:normal;color:var(--accent)}
-  .tally-card h3{margin:14px 0 6px;font-size:16px;font-weight:800;letter-spacing:-.01em}
-  .tally-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
-  .findings{margin-top:20px;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,var(--panel),var(--panel2))}
-  .findings-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 26px;border-bottom:1px solid var(--line);background:rgba(67,217,154,.05)}
-  .findings-head strong{font-size:16px;font-weight:900;letter-spacing:-.01em}
-  .findings-head span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
-  .finding{display:grid;grid-template-columns:1.2fr 1fr auto;gap:16px;align-items:center;padding:17px 26px;border-bottom:1px solid var(--line)}
-  .finding:last-child{border-bottom:none}
-  .finding h3{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.015em;line-height:1.3}
-  .finding h3 small{display:block;color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;margin-top:3px}
-  .finding .fcls{color:var(--muted);font-size:14.5px}
-  .fstatus{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;padding:6px 11px;border-radius:999px;white-space:nowrap;border:1px solid var(--line2);color:var(--muted)}
-  .fstatus.sent{color:var(--accent);border-color:rgba(67,217,154,.38);background:var(--accent-dim)}
-  .fstatus.review{color:var(--amber);border-color:rgba(232,180,74,.38);background:var(--amber-dim)}
-  .credits{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
-  .credit{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:26px}
-  .credit h3{margin:0 0 8px;font-size:17px;font-weight:900;letter-spacing:-.015em}
-  .credit p{margin:0;color:var(--muted);font-size:15px}
-  .credit p strong{color:var(--text)}
-  @media (max-width:980px){.tally{grid-template-columns:1fr 1fr}}
-  @media (max-width:640px){
-    .tally{grid-template-columns:1fr}
-    .credits{grid-template-columns:1fr}
-    .finding{grid-template-columns:1fr;gap:6px;padding:16px 20px}
-    .fstatus{justify-self:start}
-    .findings-head{padding:18px 20px}
-  }
-
-  /* tools */
-  .tools{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-  .tool{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--panel),var(--panel2));padding:32px;display:flex;flex-direction:column;transition:border-color .2s}
-  .tool:hover{border-color:rgba(67,217,154,.4)}
-  .tool .repo{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:14px;font-weight:600}
-  .tool h3{margin:10px 0 0;font-size:24px;font-weight:900;letter-spacing:-.025em}
-  .tool p{margin:14px 0 0;color:var(--muted);font-size:16px;flex:1}
-  .tool a.go{margin-top:24px;display:inline-flex;align-items:center;gap:8px;color:var(--text);font-weight:800;font-size:15px;text-decoration:none;min-height:44px}
-  .tool a.go svg{width:16px;height:16px;color:var(--accent)}
-  .tool a.go:hover{color:var(--accent)}
-
-  /* disclosure areas */
-  .areas{margin-top:44px;border-top:1px solid var(--line)}
-  .area{display:grid;grid-template-columns:56px 1fr auto;gap:22px;align-items:center;padding:28px 8px;border-bottom:1px solid var(--line);transition:background .2s}
-  .area:hover{background:rgba(255,255,255,.018)}
-  .area-icon{width:52px;height:52px;border:1px solid var(--line2);border-radius:15px;display:grid;place-items:center;background:var(--bg2);color:var(--accent)}
-  .area-icon svg{width:23px;height:23px}
-  .area h3{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em}
-  .area p{margin:6px 0 0;color:var(--muted);font-size:15.5px;max-width:660px}
-  .area-status{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--amber);border:1px solid rgba(232,180,74,.35);background:var(--amber-dim);padding:6px 11px;border-radius:999px;white-space:nowrap}
-
-  /* services */
-  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
-  .service{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);padding:30px}
-  .service .area-icon{margin-bottom:20px}
-  .service h3{margin:0 0 10px;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.3}
-  .service p{margin:0;color:var(--muted);font-size:15.5px}
-  .service ul{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
-  .service li{font-size:14.5px;color:var(--muted);padding:5px 0 5px 20px;position:relative}
-  .service li::before{content:"";position:absolute;left:0;top:14px;width:9px;height:2px;background:var(--accent);border-radius:2px}
-
-  /* methodology */
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:48px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg2)}
-  .step{padding:28px 24px 32px}
-  .step + .step{border-left:1px solid var(--line)}
-  .step .n{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--accent)}
-  .step h3{margin:15px 0 9px;font-size:17px;font-weight:900;letter-spacing:-.015em;line-height:1.3}
-  .step p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
-
-  /* policy */
-  .policy-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;margin-top:42px;align-items:start}
-  .policy-lead p{margin:0 0 18px;color:var(--muted);font-size:17.5px}
-  .policy-lead p strong{color:var(--text)}
-  .policy-list{border-top:1px solid var(--line)}
-  .policy-item{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 4px;border-bottom:1px solid var(--line)}
-  .policy-item .pn{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:13px;padding-top:3px}
-  .policy-item h3{margin:0 0 5px;font-size:17px;font-weight:900;letter-spacing:-.015em}
-  .policy-item p{margin:0;color:var(--muted);font-size:15.5px}
-
-  /* contact */
-  .contact{border-bottom:none;padding-bottom:92px}
-  .contact-card{margin-top:44px;border:1px solid var(--line2);border-radius:26px;background:linear-gradient(180deg,#10161a,#0c1013);padding:clamp(30px,6vw,56px);position:relative;overflow:hidden}
-  .contact-card::after{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-220px;border-radius:50%;background:radial-gradient(circle,rgba(67,217,154,.12),transparent 65%);pointer-events:none}
-  .contact-card > *{position:relative;z-index:1}
-  .contact-card p.lead{margin:0;color:var(--muted);max-width:580px;font-size:17.5px}
-  .contact-card p.lead strong{color:var(--text)}
-  .email-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:30px}
-  .email-link{font-size:clamp(21px,4.6vw,38px);font-weight:900;letter-spacing:-.03em;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:3px;word-break:break-all;line-height:1.25}
-  .email-link:hover{color:var(--accent)}
-  .copy-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--text);font-family:inherit;font-size:14.5px;font-weight:700;cursor:pointer;transition:border-color .2s}
-  .copy-btn:hover{border-color:rgba(235,242,238,.45)}
-  .copy-btn svg{width:16px;height:16px;color:var(--accent)}
-  .socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px;padding-top:30px;border-top:1px solid var(--line)}
-  .social{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 20px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:800;font-size:15px;transition:border-color .2s,background .2s}
-  .social:hover{border-color:rgba(67,217,154,.5);background:var(--accent-dim)}
-  .social svg{width:18px;height:18px}
-  .social span{color:var(--muted);font-weight:600}
-
-  footer{border-top:1px solid var(--line);padding:30px 0 42px}
-  .foot{display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;color:var(--faint);font-size:14px;align-items:center}
-  .foot .mono{color:var(--muted)}
-  .foot a{color:var(--muted);text-decoration:none;font-weight:700;padding:8px 2px;min-height:44px;display:inline-flex;align-items:center}
-  .foot a:hover{color:var(--accent)}
-
-  .reveal{opacity:1;transform:none}
-  @media (prefers-reduced-motion:no-preference){
-    .reveal.in{animation:settle .55s ease both}
-    @keyframes settle{from{opacity:.35;transform:translateY(10px)}to{opacity:1;transform:none}}
-  }
-  @media (max-width:980px){
-    .hero-grid{grid-template-columns:1fr;gap:42px}
-    .dossier{max-width:560px}
-    .services{grid-template-columns:1fr 1fr}
-    .stats{grid-template-columns:1fr 1fr}
-    .stat:nth-child(3){padding-left:0;border-left:none;border-top:1px solid var(--line)}
-    .stat:nth-child(4){border-top:1px solid var(--line)}
-    .stats{grid-template-columns:repeat(3,1fr)}
-    .stat:nth-child(4){padding-left:0;border-left:none}
-    .stat:nth-child(5){border-top:1px solid var(--line)}
-    .steps{grid-template-columns:1fr 1fr 1fr}
-    .step:nth-child(4){border-left:none}
-    .step:nth-child(n+4){border-top:1px solid var(--line)}
-    .policy-grid{grid-template-columns:1fr;gap:36px}
-  }
-  @media (max-width:860px){
-    .about-grid{grid-template-columns:1fr;gap:36px}
-    .work-grid{grid-template-columns:1fr}
-    .tools{grid-template-columns:1fr}
-    .cve{grid-template-columns:1fr auto;gap:14px 16px}
-    .cve .cls{grid-column:1}
-    .cve-arrow{display:none}
-  }
-  @media (max-width:640px){
-    .wrap{padding:0 20px}
-    nav.links a:not(.cta){display:none}
-    nav.links a.cta{margin-left:0}
-    .hero{padding:52px 0 0}
-    section{padding:60px 0}
-    .stats{grid-template-columns:1fr 1fr;margin-top:48px}
-    .stat b{font-size:34px}
-    .stat:nth-child(5){grid-column:1/-1;padding-left:0;border-left:none}
-    .stat{padding:22px 0 6px}
-    .stat + .stat{padding-left:0;border-left:none;border-top:1px solid var(--line)}
-    .stat:last-child{padding-bottom:30px}
-    .stat span{max-width:none}
-    .hero-actions .btn{flex:1 1 100%}
-    .status{align-items:flex-start;border-radius:18px;line-height:1.45}
-    .status i{margin-top:7px}
-    .case{padding:26px 22px}
-    .case-facts{grid-template-columns:1fr 1fr}
-    .area{grid-template-columns:48px 1fr;gap:16px;padding:24px 2px}
-    .area-icon{width:46px;height:46px;border-radius:13px}
-    .area-status{grid-column:2;justify-self:start}
-    .services{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr}
-    .step + .step{border-left:none;border-top:1px solid var(--line)}
-    .social{flex:1 1 100%;justify-content:center}
-    .dossier .row{flex-direction:column;gap:2px}
-    .dossier dd{text-align:left}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .status i{animation:none}
-    *{transition:none!important}
-  }
-.preview{overflow:hidden}.preview-stage{margin-top:44px;perspective:1400px}.preview-card{position:relative;border:1px solid var(--line2);border-radius:26px;overflow:hidden;background:var(--panel);box-shadow:0 40px 90px rgba(0,0,0,.45),0 24px 60px rgba(67,217,154,.10);transform:rotateX(4deg) rotateY(-5deg);transform-style:preserve-3d;transition:transform .6s ease}.preview-card:hover{transform:rotateX(0) rotateY(0) translateY(-4px)}.preview-card video{display:block;width:100%;height:auto;background:#000}.preview-shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.14),transparent 42%)}.preview-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}.preview-stats div{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--panel),var(--panel2));padding:22px;transition:transform .35s ease,border-color .35s ease}.preview-stats div:hover{transform:translateY(-5px) rotateX(3deg);border-color:rgba(67,217,154,.45)}.preview-stats b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;letter-spacing:-.035em;line-height:1}.preview-stats b em{font-style:normal;color:var(--accent)}.preview-stats span{display:block;margin-top:9px;color:var(--muted);font-size:14px}@media(max-width:760px){.preview-card{transform:none}.preview-stats{grid-template-columns:1fr 1fr}}@media(prefers-reduced-motion:reduce){.preview-card,.preview-stats div{transition:none;transform:none}}</style>
+:root{--bg:#04070d;--panel:rgba(13,22,34,.72);--panel2:rgba(8,15,26,.86);--line:rgba(148,233,255,.16);--line2:rgba(67,217,154,.42);--text:#f2f7f5;--muted:#a9bab4;--faint:#74867f;--green:#43d99a;--cyan:#55d9ff;--violet:#9b7bff;--amber:#e8b44a;--max:1180px;--r:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(900px 600px at 85% -5%,rgba(85,217,255,.17),transparent 60%),radial-gradient(800px 600px at -10% 25%,rgba(67,217,154,.14),transparent 60%),radial-gradient(700px 500px at 60% 110%,rgba(155,123,255,.13),transparent 60%),var(--bg);color:var(--text);font-family:Archivo,system-ui,-apple-system,sans-serif;line-height:1.55;overflow-x:hidden}
+::selection{background:var(--green);color:#04120b}a{color:inherit}.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;position:relative;z-index:2}.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}.serif{font-family:Newsreader,Georgia,serif;font-style:italic;color:var(--green);font-weight:500}
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.85;pointer-events:none}.orb{position:fixed;border-radius:50%;filter:blur(70px);z-index:0;pointer-events:none}.orb.a{width:420px;height:420px;background:rgba(67,217,154,.16);top:-140px;right:-80px}.orb.b{width:360px;height:360px;background:rgba(85,217,255,.13);bottom:10%;left:-160px}
+header{position:sticky;top:0;z-index:50;background:rgba(4,7,13,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}.brand{display:flex;gap:12px;align-items:center;text-decoration:none}.mark{width:40px;height:40px;border:1px solid var(--line2);border-radius:12px;display:grid;place-items:center;color:var(--green);background:linear-gradient(145deg,rgba(67,217,154,.2),rgba(85,217,255,.06));box-shadow:0 10px 30px rgba(67,217,154,.18);transform:perspective(300px) rotateX(8deg) rotateY(-10deg)}.brand strong{display:block;line-height:1.1}.brand span{display:block;color:var(--green);font-family:"IBM Plex Mono",monospace;font-size:12.5px}nav.links{display:flex;gap:2px;align-items:center}nav.links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:14.5px;padding:10px 13px;border-radius:10px}nav.links a:hover{color:var(--text);background:rgba(255,255,255,.06)}nav.links a.cta{background:linear-gradient(120deg,var(--green),var(--cyan));color:#04120b;font-weight:800;margin-left:8px}
+.hero{padding:92px 0 70px;perspective:1200px}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid var(--line2);background:rgba(67,217,154,.09);color:var(--green);border-radius:999px;padding:7px 14px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(67,217,154,.6);animation:pulse 2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font-size:clamp(52px,9vw,112px);line-height:.94;letter-spacing:-.045em;margin:26px 0 20px;font-weight:900;text-transform:uppercase}h1 .grad{background:linear-gradient(95deg,#fff 10%,var(--green) 48%,var(--cyan) 78%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 14px 34px rgba(85,217,255,.22))}.lede{font-size:clamp(18px,2.4vw,23px);color:var(--muted);max-width:760px;margin:0}.lede strong{color:var(--text)}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);transition:.25s}.btn.primary{background:linear-gradient(120deg,var(--green),var(--cyan));color:#04120b;border:0;box-shadow:0 16px 38px rgba(67,217,154,.28)}.btn:hover{transform:translateY(-3px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px;perspective:1000px}.stat{position:relative;padding:26px 22px;border-radius:var(--r);background:linear-gradient(155deg,rgba(255,255,255,.09),var(--panel) 45%);border:1px solid var(--line);box-shadow:0 26px 55px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.14);transform-style:preserve-3d;transition:transform .18s ease-out,border-color .25s;overflow:hidden}.stat:before{content:"";position:absolute;inset:auto -30% -70% -30%;height:120px;background:radial-gradient(closest-side,rgba(67,217,154,.35),transparent);filter:blur(18px)}.stat:hover{border-color:var(--line2)}.stat b{display:block;font-size:clamp(34px,4.5vw,52px);letter-spacing:-.04em;line-height:1;transform:translateZ(38px)}.stat span{display:block;color:var(--muted);margin-top:9px;font-size:14px;transform:translateZ(24px)}.stat .tag{position:absolute;top:16px;right:16px;color:var(--cyan);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em}
+.marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;padding:14px 0;transform:rotate(-.6deg) scale(1.02)}.marquee div{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;font-family:"IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap}.marquee b{color:var(--green)}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:86px 0}.kicker{font-family:"IBM Plex Mono",monospace;color:var(--green);font-size:13px;letter-spacing:.16em;text-transform:uppercase}h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.035em;line-height:1.04;margin:14px 0 16px}h3{letter-spacing:-.02em}.sub{color:var(--muted);font-size:18px;max-width:780px}
+.showcase{perspective:1300px}.frame{border:1px solid var(--line2);border-radius:30px;padding:12px;background:linear-gradient(150deg,rgba(85,217,255,.16),rgba(67,217,154,.08) 45%,rgba(155,123,255,.14));box-shadow:0 45px 100px rgba(0,0,0,.55),0 0 80px rgba(85,217,255,.13);transform:rotateX(4deg) rotateY(-4deg);transform-style:preserve-3d;transition:transform .2s ease-out}.frame video{display:block;width:100%;border-radius:20px;background:#000;aspect-ratio:16/9;object-fit:cover}.frame figcaption{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 8px 6px;color:var(--muted)}.frame figcaption b{color:var(--text)}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.card{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:linear-gradient(160deg,rgba(255,255,255,.07),var(--panel2));box-shadow:0 24px 50px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.1);transform-style:preserve-3d;transition:transform .18s ease-out,border-color .25s}.card:hover{border-color:var(--line2)}.card h3{margin:0 0 10px;font-size:21px}.card p{color:var(--muted);margin:0}.card p+p{margin-top:12px}.num{font-family:"IBM Plex Mono",monospace;color:var(--cyan);font-size:12px;letter-spacing:.14em}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 11px;margin:0 6px 8px 0;color:var(--muted);font-size:13.5px;background:rgba(255,255,255,.035)}.pill.hot{color:var(--green);border-color:var(--line2);background:rgba(67,217,154,.09)}
+.cve{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}.cve a{color:var(--cyan);font-family:"IBM Plex Mono",monospace;text-decoration:none;white-space:nowrap}.cve a:hover{text-decoration:underline}.sev{color:var(--amber);font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.record{list-style:none;margin:0;padding:0}.record li{display:flex;justify-content:space-between;gap:18px;padding:15px 4px;border-bottom:1px solid var(--line)}.record li:last-child{border:0}.record span{color:var(--muted);text-align:right}.record b{font-weight:700}
+.steps{counter-reset:step}.step{position:relative;padding-left:76px}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;left:24px;top:26px;font-family:"IBM Plex Mono",monospace;color:var(--green);border:1px solid var(--line2);border-radius:12px;padding:7px 9px;background:rgba(67,217,154,.08);transform:perspective(300px) rotateY(-14deg)}
+.contact{border:1px solid var(--line2);border-radius:32px;padding:clamp(30px,6vw,64px);background:radial-gradient(600px 300px at 85% 0,rgba(85,217,255,.2),transparent),linear-gradient(150deg,rgba(67,217,154,.13),var(--panel2));box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden;position:relative}.contact h2{margin-top:0}.links{display:flex;flex-wrap:wrap;gap:11px;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--faint);position:relative;z-index:2;background:rgba(4,7,13,.55)}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(28px) rotateX(5deg);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.g3,.g2{grid-template-columns:1fr}nav.links a:not(.cta){display:none}.hero{padding-top:62px}section{padding:62px 0}}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr;gap:11px}.stat{padding:20px 16px}.wrap{padding:0 17px}.cve{flex-direction:column}.record li{flex-direction:column;gap:2px}.record span{text-align:left}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Faizan Khan — home">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></span>
-      <span class="brand-text"><strong>Faizan Khan</strong><span>realf4izan.cv</span></span>
-    </a>
-    <nav class="links" aria-label="Sections">
-      <a href="#preview">Preview</a><a href="#work">Work</a>
-      <a href="#record">Record</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#tools">Tools</a>
-      <a href="#policy">Disclosure</a>
-      <a class="cta" href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
+<canvas id="scene" aria-hidden="true"></canvas><div class="orb a"></div><div class="orb b"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Faizan Khan — home"><span class="mark" aria-hidden="true">⬢</span><span><strong>Faizan Khan</strong><span>realf4izan · rank #18</span></span></a>
+<nav class="links" aria-label="Primary"><a href="#profile">Profile</a><a href="#work">Validated work</a><a href="#record">Record</a><a href="#expertise">Expertise</a><a href="#disclosure">Disclosure</a><a class="cta" href="#contact">Contact</a></nav>
+</div></header>
 <main id="top">
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-        <div>
-          <span class="status"><i></i>Open to responsible disclosure, program invitations &amp; research enquiries</span>
-          <span class="status" style="margin-left:8px;color:var(--amber);border-color:rgba(232,180,74,.45);background:var(--amber-dim);font-weight:800">Patchstack rank #34 worldwide</span>
-          <h1>Faizan Khan
-            <span class="role">Independent <span class="serif">security researcher</span></span>
-          </h1>
-          <p class="lede">I find the flaws that put real users at risk — <strong>stored XSS, broken access control, privilege escalation and payment logic bugs</strong> — prove them in an isolated lab, and report them privately so vendors can patch before anyone gets hurt. <strong>5 credited CVEs</strong> and <strong>101 lab-confirmed findings</strong> from <strong>8,513+ targets screened</strong>, specialising in <strong>WordPress plugin security</strong>.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#work">View validated work
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="mailto:realf4izan@gmail.com">realf4izan@gmail.com</a>
-          </div>
-          <div class="hero-meta">
-            <span><b>DOMAIN</b>&nbsp; realf4izan.cv</span>
-            <span><b>CREDITED AS</b>&nbsp; Faizan Baloch</span>
-            <span><b>FOCUS</b>&nbsp; WordPress · Web apps · APIs</span>
-          </div>
-        </div>
-
-        <aside class="dossier" aria-label="Researcher profile">
-          <div class="dossier-head">
-            <div class="who">
-              <span class="avatar" aria-hidden="true">FK</span>
-              <div>
-                <strong>Faizan Khan</strong>
-                <small>Independent Security Researcher</small>
-              </div>
-            </div>
-            <span class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Validated</span>
-          </div>
-          <dl>
-            <div class="row"><dt>Website</dt><dd><a href="https://realf4izan.cv">realf4izan.cv</a></dd></div>
-            <div class="row"><dt>Specialisation</dt><dd>WordPress plugin security</dd></div>
-            <div class="row"><dt>Core classes</dt><dd>BAC · Priv-esc · XSS · Logic</dd></div>
-            <div class="row"><dt>Credited CVEs</dt><dd>5 — Patchstack &amp; Wordfence</dd></div>
-            <div class="row"><dt>Patchstack rank</dt><dd>#34 worldwide · Dec 2026</dd></div>
-            <div class="row"><dt>Patchstack-validated</dt><dd>4 reports</dd></div>
-            <div class="row"><dt>Targets screened</dt><dd>8,513+ · Dec 2026</dd></div>
-            <div class="row"><dt>Findings</dt><dd>101 lab-confirmed</dd></div>
-            <div class="row"><dt>Reports submitted</dt><dd>82 · email &amp; official forms</dd></div>
-            <div class="row"><dt>Disclosure</dt><dd>Vendor-first, private</dd></div>
-            <div class="row"><dt>Contact</dt><dd><a href="mailto:realf4izan@gmail.com">realf4izan@gmail.com</a></dd></div>
-          </dl>
-          <div class="dossier-foot"><strong>Every report is lab-verified</strong> with controlled accounts and positive / negative controls before it reaches a vendor. No scanner noise. No unproven claims.</div>
-        </aside>
-      </div>
-
-      <div class="stats">
-        <div class="stat"><b><em>#34</em></b><span>Patchstack researcher rank worldwide — December 2026</span></div>
-        <div class="stat"><b>5</b><span>Credited CVEs — finder credit “Faizan Baloch”</span></div>
-        <div class="stat"><b>101</b><span>Lab-confirmed findings — reproduced in an isolated lab with controls before reporting</span></div>
-        <div class="stat"><b>82</b><span>Reports submitted — 72 by email and 10 through official vendor or program forms</span></div>
-        <div class="stat"><b>8,513<em>+</em></b><span>Targets screened — policy and source triage, with deeper lab work where it counted</span></div>
-      </div>
-    </div>
-  </div>
-
-  <section id="preview" class="preview"><div class="wrap"><div class="sec-head reveal"><div><div class="sec-label">3D PORTFOLIO PREVIEW · DECEMBER 2026</div><h2>The record, in <span class="serif">3D.</span></h2></div><p class="sec-intro">A 3D preview of the portfolio — 8,513+ targets screened, 101 lab-confirmed findings, 82 reports submitted and 5 credited CVEs.</p></div><div class="preview-stage reveal"><div class="preview-card"><video src="final-video.mp4" autoplay muted loop playsinline controls preload="metadata" aria-label="3D portfolio preview video"></video><div class="preview-shine"></div></div><div class="preview-stats"><div><b>8,513<em>+</em></b><span>Targets screened</span></div><div><b>101</b><span>Lab-confirmed findings</span></div><div><b>82</b><span>Reports submitted</span></div><div><b>5</b><span>Credited CVEs</span></div></div></div></div></section><!-- ABOUT -->
-  <section id="about">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">01 — PROFILE</div>
-          <h2>Security research,<br />done <span class="serif">responsibly.</span></h2>
-        </div>
-        <p class="sec-intro">An independent researcher focused on the software millions of sites depend on — and the authorization mistakes that quietly expose their users.</p>
-      </div>
-      <div class="about-grid">
-        <div class="reveal">
-          <p>My work is <strong>deep, manual and evidence-first</strong>: mapping users, roles, capabilities and trust boundaries, auditing source where available, then proving impact in an isolated lab before anything is reported.</p>
-          <p>Each finding ships with <strong>clear reproduction steps, demonstrated impact and concrete remediation guidance</strong> — written so a vendor's engineering team can verify, patch and retest without guesswork.</p>
-          <p>Disclosure is always <strong>vendor-first and private</strong>. Vendors receive the full technical detail and time to ship a fix; public credit only ever follows a patch.</p>
-        </div>
-        <aside class="principles reveal" aria-label="Research principles">
-          <h3>Research principles</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Authorised scope only — published programs or written permission</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Lab proof before any claim — controls on every finding</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Minimal impact — never other users' real data</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Private, vendor-first disclosure with patch time</li>
-          </ul>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- VALIDATED WORK -->
-  <section id="work">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">02 — VALIDATED WORK</div>
-          <h2>Findings that held up<br />to <span class="serif">independent review.</span></h2>
-        </div>
-        <p class="sec-intro">Five credited CVEs, plus two December reports validated by Patchstack and moving through vendor disclosure. Full totals are in the track record below.</p>
-      </div>
-
-
-      <div class="ledger reveal" aria-label="Credited CVEs">
-        <div class="ledger-head">
-          <strong>Credited CVEs</strong>
-          <span>FINDER CREDIT · FAIZAN BALOCH</span>
-        </div>
-        <a class="cve" href="https://cve.bz/cve/CVE-2026-131592" target="_blank" rel="noopener">
-          <div><span class="cve-id">CVE-2026-131592</span><h3>AgeChecker</h3></div>
-          <div class="cls">Unauthenticated stored XSS<small>Wordfence CNA · Published 9 Dec 2026</small></div>
-          <div class="cvss"><b>7.2</b><span>CVSS · HIGH</span></div>
-          <span class="cve-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="cve" href="https://cve.bz/cve/CVE-2026-138123" target="_blank" rel="noopener">
-          <div><span class="cve-id">CVE-2026-138123</span><h3>MailUp</h3></div>
-          <div class="cls">Stored XSS<small>Patchstack CNA · Published 5 Dec 2026</small></div>
-          <div class="cvss"><b>7.1</b><span>CVSS · HIGH</span></div>
-          <span class="cve-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="cve" href="https://cve.bz/cve/CVE-2026-147320" target="_blank" rel="noopener">
-          <div><span class="cve-id">CVE-2026-147320</span><h3>WP Event Aggregator</h3></div>
-          <div class="cls">Stored XSS<small>Patchstack CNA · Published 11 Dec 2026</small></div>
-          <div class="cvss"><b>7.1</b><span>CVSS · HIGH</span></div>
-          <span class="cve-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </a>
-        <div class="ledger-foot">Public record: <a href="https://patchstack.com/database/researchers/760d23a0-1a2a-4b5f-9214-dad1f1c80446" target="_blank" rel="noopener">Patchstack researcher profile — Faizan Baloch ↗</a></div>
-      </div>
-
-      <h3 class="subhead reveal">December 2026 · Validated, disclosure in progress</h3>
-      <div class="work-grid tight">
-        <article class="case reveal">
-          <div class="case-top">
-            <span class="case-num">CASE / 01</span>
-            <span class="badge badge-valid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Validated · Dec 2026</span>
-          </div>
-          <div class="severity"><i></i>HIGH SEVERITY</div>
-          <h3>Privilege Escalation<span class="vendor">WCFM Marketplace — WordPress plugin</span></h3>
-          <p>A High-severity flaw allowing a low-privileged user to escalate their account privileges. Reproduced and confirmed in an isolated lab with controlled accounts, then validated by the Patchstack security team and moved into vendor disclosure.</p>
-          <div class="case-facts">
-            <div><span>Class</span><strong>Privilege escalation</strong></div>
-            <div><span>Platform</span><strong>WordPress plugin</strong></div>
-            <div><span>Verified via</span><strong>Isolated lab + controls</strong></div>
-            <div><span>Status</span><strong>Vendor disclosure</strong></div>
-          </div>
-          <div class="tags"><span class="tag">High severity</span><span class="tag">Access control</span><span class="tag">Patchstack</span></div>
-        </article>
-
-        <article class="case reveal">
-          <div class="case-top">
-            <span class="case-num">CASE / 02</span>
-            <span class="badge badge-disclosure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>In vendor disclosure</span>
-          </div>
-          <div class="severity"><i class="med"></i>STORED XSS</div>
-          <h3>Stored Cross-Site Scripting<span class="vendor">Directorist — WordPress plugin</span></h3>
-          <p>A stored XSS vulnerability confirmed with controlled test accounts and real execution in the victim's context. Validated by Patchstack and now in the vendor disclosure process so a patch can reach users.</p>
-          <div class="case-facts">
-            <div><span>Class</span><strong>Stored XSS</strong></div>
-            <div><span>Platform</span><strong>WordPress plugin</strong></div>
-            <div><span>Verified via</span><strong>Isolated lab + controls</strong></div>
-            <div><span>Status</span><strong>Vendor disclosure</strong></div>
-          </div>
-          <div class="tags"><span class="tag">Stored XSS</span><span class="tag">Input handling</span><span class="tag">Patchstack</span></div>
-        </article>
-      </div>
-
-      <p class="work-note reveal"><strong>A note on detail:</strong> for the two December reports, exploit specifics and reproduction steps stay private until vendors ship fixes. The three CVEs above are public record and linked to their entries.</p>
-    </div>
-  </section>
-
-  <!-- TRACK RECORD -->
-  <section id="record">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">03 — TRACK RECORD · DECEMBER 2026</div>
-          <h2>Checked, found,<br /><span class="serif">reported.</span></h2>
-        </div>
-        <p class="sec-intro">The full December 2026 tally, recounted from my research records on 25 December 2026: everything screened, everything confirmed in the lab, and what has actually been submitted. Classes only — exploit details stay with the vendors until patches ship.</p>
-      </div>
-
-      <div class="tally">
-        <div class="tally-card reveal">
-          <b>8,513<em>+</em></b>
-          <h3>Targets screened</h3>
-          <p>Plugins, SDKs and security programs screened through policy, scope and source triage. Screening isn't a deep audit of every target — promising surfaces got source review, handler mapping and isolated lab testing, while hardened ones were documented and closed.</p>
-        </div>
-        <div class="tally-card reveal">
-          <b>101</b>
-          <h3>Lab-confirmed findings</h3>
-          <p>Lab-confirmed vulnerabilities, each reproduced in an isolated lab with controlled accounts and positive / negative controls before any report was written.</p>
-        </div>
-        <div class="tally-card reveal">
-          <b>82</b>
-          <h3>Reports submitted</h3>
-          <p>Responsible disclosures actually delivered: 72 by email to verified vendor contacts and 10 through official vendor or program forms. Submitted doesn't mean accepted — several are still with vendor security teams.</p>
-        </div>
-        <div class="tally-card reveal">
-          <b>5</b>
-          <h3>Credited CVEs</h3>
-          <p>5 credited CVEs, with finder credit “Faizan Baloch”, and 4 reports validated by Patchstack, including a High-severity privilege escalation.</p>
-        </div>
-      </div>
-
-      <p class="work-note reveal"><strong>Research update · 25 Dec 2026:</strong> I recounted the December records from the original round reports, with lane files and duplicates counted only once. The honest total is 8,513+ targets screened, 101 findings confirmed in an isolated lab, and 82 reports submitted. Screening includes policy and source triage, so it isn't 8,513 deep audits; only lab-proven issues count as findings. The selected findings below are examples, and full details for anything still in disclosure stay private until vendors ship fixes.</p>
-
-      <div class="findings reveal" aria-label="December 2026 lab-confirmed findings">
-        <div class="findings-head">
-          <strong>December 2026 — lab-confirmed findings reported to vendors</strong>
-          <span>CLASS &amp; STATUS ONLY · DETAILS WITH VENDORS</span>
-        </div>
-        <div class="finding">
-          <h3>WP Travel <small>v12.2.1</small></h3>
-          <span class="fcls">Unauthenticated payment bypass</span>
-          <span class="fstatus review">Vendor investigating</span>
-        </div>
-        <div class="finding">
-          <h3>Rox Appointment Booking <small>v1.3.7 · Wpmet</small></h3>
-          <span class="fcls">Unauthenticated payment-method bypass</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>WP Project Manager <small>v4.1.2 · WeDevs</small></h3>
-          <span class="fcls">Subscriber broken access control</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Estatik</h3>
-          <span class="fcls">Subscriber access to unpublished properties</span>
-          <span class="fstatus sent">Vendor confirmed receipt</span>
-        </div>
-        <div class="finding">
-          <h3>Payoneer Checkout <small>v4.0.1</small></h3>
-          <span class="fcls">Payment-flow flaw — lab-confirmed</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Creator LMS <small>v1.2.26</small></h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Pie Register <small>v4.0.0.1</small></h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>MotoPress plugin</h3>
-          <span class="fcls">Payment bypass</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Checkout Fees for WooCommerce <small>v3.3.0 · Tyche</small></h3>
-          <span class="fcls">Gateway-discount mismatch</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>LightStart <small>v2.6.27</small></h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Brizy <small>v2.8.27</small></h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>AMP for WP <small>v1.1.23</small></h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Midtrans payment plugin</h3>
-          <span class="fcls">Payment-flow flaw — lab-confirmed</span>
-          <span class="fstatus sent">Reported</span>
-        </div>
-        <div class="finding">
-          <h3>Cashfree payment plugin</h3>
-          <span class="fcls">Cash-on-delivery payment bypass</span>
-          <span class="fstatus">Report prepared</span>
-        </div>
-        <div class="finding">
-          <h3>Related Posts plugin</h3>
-          <span class="fcls">Lab-confirmed vulnerability</span>
-          <span class="fstatus">Report prepared</span>
-        </div>
-      </div>
-
-      <h3 class="subhead reveal">Credits &amp; recognition</h3>
-      <div class="credits">
-        <article class="credit reveal">
-          <h3>Pi Web Solution — public changelog credit</h3>
-          <p>The <strong>Pi Web Solution v1.2.63</strong> changelog publicly credits <strong>Faizan Khan</strong> for a reported security fix.</p>
-        </article>
-        <article class="credit reveal">
-          <h3>rtMedia — public changelog credit</h3>
-          <p>The <strong>rtMedia 4.7.20</strong> changelog publicly credits <strong>Faizan Khan (realf4izan)</strong> after the reported album and media ownership issue was fixed.</p>
-        </article>
-        <article class="credit reveal">
-          <h3>Acadlix — fix confirmed, credit coming</h3>
-          <p>Acadlix support confirmed the reported issue is being fixed, with <strong>researcher credit in the upcoming update</strong>.</p>
-        </article>
-        <article class="credit reveal">
-          <h3>Patchstack — rank #34 worldwide</h3>
-          <p>Ranked <strong>#34 on Patchstack's researcher leaderboard</strong> for December 2026, with 4 validated reports and 5 credited CVEs.</p>
-        </article>
-        <article class="credit reveal">
-          <h3>Vendor acknowledgements</h3>
-          <p>Further fixes acknowledged directly by vendors this cycle — including <strong>WPFunnels</strong> (fix confirmed) and a release-notes credit offered by the <strong>Invite Anyone</strong> maintainer.</p>
-        </article>
-      </div>
-
-      <p class="work-note reveal"><strong>Honest outcomes:</strong> not every report lands — this cycle also closed 2 duplicates and 2 reports assessed as working-as-designed or out of scope. They're counted in “screened”, never in “found”, and an invalid claim I caught in my own records was removed from the confirmed total.</p>
-    </div>
-  </section>
-
-  <!-- INDEPENDENT DISCLOSURES -->
-  <section id="disclosures">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">04 — INDEPENDENT DISCLOSURES</div>
-          <h2>Recent disclosure<br /><span class="serif">areas.</span></h2>
-        </div>
-        <p class="sec-intro">82 reports submitted to vendors and programs — 72 by email, 10 through official forms — from 8,513+ targets screened and 101 lab-confirmed findings. Only the vulnerability class is shown publicly — full technical details stay with each vendor while disclosure is in progress.</p>
-      </div>
-
-      <div class="areas">
-        <div class="area reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/><circle cx="12" cy="16" r="1.4" fill="currentColor"/></svg></span>
-          <div>
-            <h3>Authentication &amp; MFA</h3>
-            <p>Weaknesses in sign-in and multi-factor flows — the controls meant to prove identity, tested end to end against the product's own security model.</p>
-          </div>
-          <span class="area-status">DEC 2026 · PRIVATE</span>
-        </div>
-        <div class="area reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
-          <div>
-            <h3>Payment &amp; Business Logic</h3>
-            <p>Checkout, membership and booking flows where state can be manipulated — payment bypass, price and workflow tampering, and steps that can be skipped.</p>
-          </div>
-          <span class="area-status">DEC 2026 · PRIVATE</span>
-        </div>
-        <div class="area reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 11l-3 3M19 11l3 3"/></svg></span>
-          <div>
-            <h3>Broken Access Control</h3>
-            <p>IDOR / BOLA and missing authorization across AJAX actions, REST routes and handlers — proven with two controlled accounts, one reaching the other's data.</p>
-          </div>
-          <span class="area-status">DEC 2026 · PRIVATE</span>
-        </div>
-        <div class="area reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span>
-          <div>
-            <h3>Cross-Site Scripting</h3>
-            <p>Stored and reflected XSS through unsanitised settings, profile fields and attributes — confirmed with real execution, never reflection alone.</p>
-          </div>
-          <span class="area-status">DEC 2026 · PRIVATE</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERTISE / SERVICES -->
-  <section id="expertise">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">05 — EXPERTISE</div>
-          <h2>What I <span class="serif">test.</span></h2>
-        </div>
-        <p class="sec-intro">Manual, hypothesis-driven testing of the boundaries that matter: who can do what, to whose data, and at what price.</p>
-      </div>
-
-      <div class="services">
-        <article class="service reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
-          <h3>WordPress Plugin Auditing</h3>
-          <p>Source-level review of hooks, nonces, capability checks and input handling — prioritising security-sensitive, under-reviewed plugins.</p>
-          <ul>
-            <li>AJAX, REST &amp; admin-post handlers</li>
-            <li>Capability &amp; nonce verification</li>
-            <li>Settings, uploads &amp; shortcodes</li>
-          </ul>
-        </article>
-        <article class="service reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></span>
-          <h3>Authorization &amp; Tenant Isolation</h3>
-          <p>Role and ownership boundaries tested with controlled accounts — proving exactly where one user can cross into another's space.</p>
-          <ul>
-            <li>IDOR / BOLA &amp; privilege escalation</li>
-            <li>Role &amp; capability bypass</li>
-            <li>Multi-tenant data separation</li>
-          </ul>
-        </article>
-        <article class="service reveal">
-          <span class="area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>
-          <h3>Payments &amp; Business Logic</h3>
-          <p>The money paths: checkout, subscriptions, memberships and bookings, checked for state manipulation and workflow abuse.</p>
-          <ul>
-            <li>Payment bypass &amp; price tampering</li>
-            <li>Workflow &amp; state-machine flaws</li>
-            <li>Authentication &amp; MFA flows</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- TOOLS -->
-  <section id="tools">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">06 — OPEN SOURCE</div>
-          <h2>Tools I build<br />and <span class="serif">hunt with.</span></h2>
-        </div>
-        <p class="sec-intro">Public tooling from the same workflow behind the findings above — audit the authorization surface first, then prove impact by hand.</p>
-      </div>
-      <div class="tools">
-        <article class="tool reveal">
-          <span class="repo">github.com/realf4izan/wp-ajax-audit</span>
-          <h3>wp-ajax-audit</h3>
-          <p>A Python auditor for WordPress AJAX and REST authorization — mapping handlers and the checks guarding them, so missing capability and nonce verification surfaces fast.</p>
-          <a class="go" href="https://github.com/realf4izan/wp-ajax-audit" target="_blank" rel="noopener">View on GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        </article>
-        <article class="tool reveal">
-          <span class="repo">github.com/realf4izan/bug-bounty-playbook</span>
-          <h3>bug-bounty-playbook</h3>
-          <p>My working playbook for scoped, hypothesis-driven hunting — security modelling, lab verification with controls, and vendor-first reporting that gets validated.</p>
-          <a class="go" href="https://github.com/realf4izan/bug-bounty-playbook" target="_blank" rel="noopener">View on GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- METHODOLOGY -->
-  <section id="methodology">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">07 — METHODOLOGY</div>
-          <h2>Lab-verified,<br />every <span class="serif">single time.</span></h2>
-        </div>
-        <p class="sec-intro">No production probing, no scanner-only reports. A finding is only a finding when it survives controlled proof.</p>
-      </div>
-
-      <div class="steps reveal">
-        <div class="step">
-          <div class="n">STEP 01</div>
-          <h3>Scope &amp; authorisation</h3>
-          <p>Testing only where it's permitted — published programs, stated scope, or written vendor permission. No exceptions.</p>
-        </div>
-        <div class="step">
-          <div class="n">STEP 02</div>
-          <h3>Security model</h3>
-          <p>Users, roles, resources and trust boundaries are mapped first, so every test starts from a clear hypothesis.</p>
-        </div>
-        <div class="step">
-          <div class="n">STEP 03</div>
-          <h3>Lab reproduction</h3>
-          <p>Each hypothesis is reproduced in an isolated lab with controlled test accounts — never against real users.</p>
-        </div>
-        <div class="step">
-          <div class="n">STEP 04</div>
-          <h3>Controls &amp; impact</h3>
-          <p>Positive and negative controls confirm the root cause, the minimum privilege required, and the real-world impact.</p>
-        </div>
-        <div class="step">
-          <div class="n">STEP 05</div>
-          <h3>Report &amp; retest</h3>
-          <p>The vendor gets root cause, reproduction and a suggested fix — then time to patch, and a retest when they do.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DISCLOSURE POLICY -->
-  <section id="policy">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">08 — RESPONSIBLE DISCLOSURE</div>
-          <h2>My disclosure<br /><span class="serif">policy.</span></h2>
-        </div>
-      </div>
-
-      <div class="policy-grid">
-        <div class="policy-lead reveal">
-          <p>If you received a report from me, it was <strong>verified in an isolated lab</strong> and sent to you first — privately, with everything your team needs to reproduce and fix it.</p>
-          <p>I don't publish exploit details, name unpatched vendors, or set public deadlines to force a response. <strong>Users come first; credit comes after the patch.</strong></p>
-          <a class="btn btn-ghost" href="mailto:realf4izan@gmail.com?subject=Security%20disclosure%20—%20realf4izan.cv">Report / reply by email
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-        <div class="policy-list reveal">
-          <div class="policy-item">
-            <span class="pn">/ 01</span>
-            <div><h3>Vendor first, always</h3><p>Full technical detail goes to the vendor or platform privately before any public mention of any kind.</p></div>
-          </div>
-          <div class="policy-item">
-            <span class="pn">/ 02</span>
-            <div><h3>Minimal proof, no real data</h3><p>Impact is demonstrated with controlled accounts in a lab. Real user data is never accessed, kept or shared.</p></div>
-          </div>
-          <div class="policy-item">
-            <span class="pn">/ 03</span>
-            <div><h3>Time to patch</h3><p>Vendors get a fair window to ship a fix and reach their users before anything is discussed publicly.</p></div>
-          </div>
-          <div class="policy-item">
-            <span class="pn">/ 04</span>
-            <div><h3>Credit after the fix</h3><p>Public acknowledgement is welcome once users are protected — and only ever describes the class, not the exploit.</p></div>
-          </div>
-          <div class="policy-item">
-            <span class="pn">/ 05</span>
-            <div><h3>Good-faith research</h3><p>All testing is authorised, scoped and aimed at protecting users. Questions about a report are answered personally.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-label">09 — CONTACT</div>
-          <h2>Vendor, program,<br />or product to <span class="serif">review?</span></h2>
-        </div>
-      </div>
-
-      <div class="contact-card reveal">
-        <p class="lead"><strong>Email is the fastest way to reach me.</strong> Security questions, disclosure replies, program invitations and review enquiries are all answered personally.</p>
-        <div class="email-row">
-          <a class="email-link" href="mailto:realf4izan@gmail.com">realf4izan@gmail.com</a>
-          <button class="copy-btn" id="copyEmail" type="button" aria-live="polite">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-            <span id="copyLabel">Copy email</span>
-          </button>
-        </div>
-        <div class="socials">
-          <a class="social" href="https://github.com/realf4izan" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            GitHub <span>@realf4izan</span>
-          </a>
-          <a class="social" href="https://www.instagram.com/real_f4izan" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r=".6" fill="currentColor"/></svg>
-            Instagram <span>@real_f4izan</span>
-          </a>
-          <a class="social" href="https://realf4izan.cv" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.9 4 9.5s-1.3 6.9-4 9.5c-2.7-2.6-4-5.9-4-9.5s1.3-6.9 4-9.5z"/></svg>
-            Web <span>realf4izan.cv</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<div class="wrap hero">
+<span class="eyebrow"><span class="dot"></span> PATCHSTACK GLOBAL RANK #18 · INDEPENDENT SECURITY RESEARCHER</span>
+<h1>Faizan<br><span class="grad">Khan</span></h1>
+<p class="lede">I find, prove and responsibly disclose vulnerabilities in <strong>WordPress plugins and web applications</strong> — lab-verified, vendor-first, and credited publicly. <strong>5 credited CVEs</strong>, <strong>101 lab-confirmed findings</strong> and <strong>8,513+ targets screened</strong>.</p>
+<div class="hero-actions"><a class="btn primary" href="#work">Explore validated work ↓</a><a class="btn" href="https://patchstack.com/database/researcher/realf4izan/" target="_blank" rel="noopener">Patchstack profile ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="stats" aria-label="Headline statistics: Patchstack rank 18, 5 credited CVEs, 101 lab-confirmed findings, 8513+ targets screened">
+<article class="stat tilt"><span class="tag">GLOBAL</span><b>#18</b><span>Patchstack global researcher rank</span></article>
+<article class="stat tilt"><span class="tag">CREDITED</span><b><span data-count="5">5</span> CVE</b><span>Credited CVEs via Patchstack &amp; Wordfence</span></article>
+<article class="stat tilt"><span class="tag">LAB-PROVEN</span><b data-count="101">101</b><span>Lab-confirmed findings</span></article>
+<article class="stat tilt"><span class="tag">SCREENED</span><b data-count="8513" data-suffix="+">8,513+</b><span>Targets screened · 82 reports submitted</span></article>
+</div></div>
+<div class="marquee" aria-hidden="true"><div><span><b>#18</b> PATCHSTACK GLOBAL RANK</span><span><b>5</b> CREDITED CVES</span><span><b>101</b> LAB-CONFIRMED FINDINGS</span><span><b>82</b> REPORTS SUBMITTED</span><span><b>8,513+</b> TARGETS SCREENED</span><span><b>#18</b> PATCHSTACK GLOBAL RANK</span><span><b>5</b> CREDITED CVES</span><span><b>101</b> LAB-CONFIRMED FINDINGS</span><span><b>82</b> REPORTS SUBMITTED</span><span><b>8,513+</b> TARGETS SCREENED</span></div></div>
+<section class="showcase"><div class="wrap reveal">
+<p class="kicker">3D portfolio preview</p><h2>The research, <span class="serif">in motion.</span></h2>
+<p class="sub">A three-dimensional preview of the portfolio data: rank #18, 5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted and 8,513+ targets screened.</p>
+<figure class="frame tilt" style="margin:34px 0 0"><video src="final-video.mp4" autoplay muted loop playsinline controls preload="metadata" aria-label="3D portfolio design preview video"></video><figcaption><span><b>3D portfolio design preview</b> · realf4izan.cv</span><span class="mono">rank #18 · 5 CVE · 8,513+</span></figcaption></figure>
+</div></section>
+<section id="profile"><div class="wrap reveal">
+<p class="kicker">01 · Profile</p><h2>Vendor-first research,<br><span class="serif">publicly credited.</span></h2>
+<div class="grid g2" style="margin-top:34px">
+<article class="card tilt"><p class="num">WHO</p><h3>Faizan Khan · realf4izan</h3><p>Independent Security Researcher credited as <strong style="color:var(--text)">Faizan Baloch</strong> in public vulnerability databases. I specialise in WordPress plugin security — finding authorisation flaws, injection bugs and unsafe file handling, then proving each issue in a local lab before disclosure.</p><p>Every report goes to the vendor first, with a clear reproduction, impact statement and remediation guidance.</p></article>
+<article class="card tilt"><p class="num">STANDING</p><h3>Patchstack global rank #18</h3><p>Ranked <strong style="color:var(--text)">#18 globally</strong> on Patchstack, with 5 credited CVEs, 101 lab-confirmed findings, 82 reports submitted and 8,513+ targets screened.</p><p style="margin-top:18px"><span class="pill hot">Rank #18</span><span class="pill hot">5 CVE</span><span class="pill">101 findings</span><span class="pill">82 reports</span><span class="pill">8,513+ screened</span></p></article>
+</div></div></section>
+<section id="work"><div class="wrap reveal">
+<p class="kicker">02 · Validated work</p><h2>Credited CVEs &amp;<br><span class="serif">proven impact.</span></h2>
+<p class="sub">Five credited CVEs in total. Selected publicly listed records below; each was reproduced in a lab and disclosed vendor-first.</p>
+<div class="grid" style="margin-top:34px">
+<article class="card tilt cve"><div><p class="sev">Authenticated · Stored XSS</p><h3>Directorist — Authenticated Stored Cross-Site Scripting</h3><p>Contributor-level stored XSS via listing content, credited through Patchstack.</p></div><a href="https://patchstack.com/database/wordpress/plugin/directorist/vulnerability/wordpress-directorist-plugin-8-5-2-authenticated-contributor-stored-cross-site-scripting-vulnerability" target="_blank" rel="noopener">Patchstack ↗</a></article>
+<article class="card tilt cve"><div><p class="sev">Authenticated · Privilege escalation</p><h3>WCFM Marketplace — Authenticated Privilege Escalation</h3><p>Authorisation flaw allowing a lower-privileged user to escalate privileges, credited through Patchstack.</p></div><a href="https://patchstack.com/database/wordpress/plugin/wc-frontend-manager/vulnerability/wordpress-wcfm-marketplace-plugin-3-7-4-authenticated-privilege-escalation-vulnerability" target="_blank" rel="noopener">Patchstack ↗</a></article>
+<article class="card tilt cve"><div><p class="sev">Authenticated · Stored XSS</p><h3>Directorist — Authenticated Stored Cross-Site Scripting</h3><p>Additional credited Directorist stored XSS record in the Patchstack database.</p></div><a href="https://patchstack.com/database/wordpress/plugin/directorist/vulnerability/wordpress-directorist-plugin-8-5-2-authenticated-contributor-stored-cross-site-scripting-vulnerability" target="_blank" rel="noopener">Patchstack ↗</a></article>
+</div>
+<div class="grid g2" style="margin-top:16px">
+<article class="card tilt"><p class="num">CASE STUDY</p><h3>WCFM Marketplace</h3><p>Privilege-escalation research across marketplace roles: tracing capability checks through vendor workflows until a lower-privileged account could reach capabilities it should never hold — then documenting the exact path for the vendor.</p></article>
+<article class="card tilt"><p class="num">CASE STUDY</p><h3>Directorist</h3><p>Stored cross-site scripting through contributor-controlled listing fields: mapping where input was saved, where it was rendered, and which sanitisation step was missing.</p></article>
+</div></div></section>
+<section id="record"><div class="wrap reveal">
+<p class="kicker">03 · Record</p><h2>December findings &amp;<br><span class="serif">public credits.</span></h2>
+<div class="grid g2" style="margin-top:34px">
+<article class="card"><h3>December 2026 findings</h3><p style="margin-bottom:16px">Lab-confirmed plugin findings from the December research run.</p><span class="pill">Broken access control</span><span class="pill">Stored XSS</span><span class="pill">Reflected XSS</span><span class="pill">SQL injection</span><span class="pill">Arbitrary file upload</span><span class="pill">Privilege escalation</span><span class="pill">CSRF</span><span class="pill">Sensitive data exposure</span><span class="pill">IDOR</span><span class="pill">Authentication bypass</span><span class="pill">Path traversal</span><span class="pill">SSRF</span><span class="pill">Open redirect</span><span class="pill">Missing authorisation</span><span class="pill">Unsafe deserialisation</span></article>
+<article class="card"><h3>Public credits</h3><ul class="record"><li><b>Patchstack</b><span>Global rank #18 · researcher profile</span></li><li><b>Wordfence</b><span>Credited vulnerability research</span></li><li><b>CVE programme</b><span>5 credited CVEs</span></li><li><b>Reports</b><span>82 submitted · 101 lab-confirmed</span></li><li><b>Coverage</b><span>8,513+ targets screened</span></li></ul></article>
+</div></div></section>
+<section id="expertise"><div class="wrap reveal">
+<p class="kicker">04 · Expertise &amp; tools</p><h2>Deep in WordPress,<br><span class="serif">fluent on the web.</span></h2>
+<div class="grid g3" style="margin-top:34px">
+<article class="card tilt"><p class="num">FOCUS</p><h3>WordPress plugin security</h3><p>Capability and nonce checks, AJAX actions, REST routes, shortcodes, file uploads and role boundaries across popular plugins.</p></article>
+<article class="card tilt"><p class="num">CLASSES</p><h3>Vulnerability classes</h3><p>Stored and reflected XSS, SQL injection, privilege escalation, broken access control, IDOR, CSRF, SSRF and arbitrary file upload.</p></article>
+<article class="card tilt"><p class="num">METHOD</p><h3>Lab-verified proof</h3><p>Local WordPress labs, minimal proof-of-concept, impact analysis and remediation notes in every vendor report.</p></article>
+</div>
+<article class="card" style="margin-top:16px"><h3>Toolbox</h3><p style="margin-bottom:16px">The everyday kit behind the screening of 8,513+ targets.</p><span class="pill hot">Burp Suite</span><span class="pill">WordPress lab</span><span class="pill">WPScan</span><span class="pill">Nuclei</span><span class="pill">ffuf</span><span class="pill">sqlmap</span><span class="pill">Caido</span><span class="pill">Docker</span><span class="pill">PHP</span><span class="pill">JavaScript</span><span class="pill">Python</span><span class="pill">Bash</span><span class="pill">Git &amp; GitHub</span><span class="pill">Patchstack</span><span class="pill">Wordfence</span></article>
+</div></section>
+<section id="disclosure"><div class="wrap reveal">
+<p class="kicker">05 · Disclosure</p><h2>Responsible by <span class="serif">default.</span></h2>
+<div class="grid g3 steps" style="margin-top:34px">
+<article class="card step"><h3>Prove it in the lab</h3><p>Reproduce locally, minimise the proof-of-concept and confirm real-world impact before contacting anyone.</p></article>
+<article class="card step"><h3>Vendor first</h3><p>Report privately to the vendor or through Patchstack / Wordfence, with reproduction steps and a suggested fix.</p></article>
+<article class="card step"><h3>Publish after the patch</h3><p>Public credit and detail only once a fix is available, so users can update before attackers can adapt.</p></article>
+</div></div></section>
+<section id="contact"><div class="wrap reveal"><div class="contact">
+<p class="kicker">06 · Contact</p><h2>Found a plugin that<br>needs a <span class="serif">second look?</span></h2>
+<p class="sub">Security research, plugin audits and responsible-disclosure collaboration — currently Patchstack global rank #18, with 5 credited CVEs and 8,513+ targets screened.</p>
+<div class="links"><a class="btn primary" href="mailto:realf4izan@gmail.com">realf4izan@gmail.com</a><a class="btn" href="https://github.com/realf4izan" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://patchstack.com/database/researcher/realf4izan/" target="_blank" rel="noopener">Patchstack · rank #18 ↗</a></div>
+</div></div></section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 Faizan Khan — Independent Security Researcher</span>
-    <span class="mono">realf4izan.cv</span>
-    <a href="#top">Back to top ↑</a>
-  </div>
-</footer>
-
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Faizan Khan · realf4izan.cv</span><span class="mono">rank #18 · 5 CVE · 101 findings · 82 reports · 8,513+</span></div></footer>
 <script>
-  (function () {
-    var els = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      els.forEach(function (el) { el.classList.add('in'); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
-    els.forEach(function (el) { io.observe(el); });
-  })();
-
-  (function () {
-    var btn = document.getElementById('copyEmail');
-    var label = document.getElementById('copyLabel');
-    if (!btn || !label) return;
-    btn.addEventListener('click', function () {
-      var email = 'realf4izan@gmail.com';
-      function done() {
-        label.textContent = 'Copied ✓';
-        setTimeout(function () { label.textContent = 'Copy email'; }, 2000);
-      }
-      function fallback() {
-        var ta = document.createElement('textarea');
-        ta.value = email;
-        ta.style.position = 'fixed'; ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); done(); } catch (e) { label.textContent = email; }
-        document.body.removeChild(ta);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(done, fallback);
-      } else { fallback(); }
-    });
-  })();
+document.getElementById('year').textContent=new Date().getFullYear();
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Interactive 3D wireframe sphere + particle field */
+(function(){var c=document.getElementById('scene'),x=c.getContext('2d'),W,H,pts=[],edges=[],mx=0,my=0,t=0,N=210;
+for(var i=0;i<N;i++){var phi=Math.acos(1-2*(i+.5)/N),th=Math.PI*(1+Math.sqrt(5))*i;pts.push([Math.cos(th)*Math.sin(phi),Math.cos(phi),Math.sin(th)*Math.sin(phi)]);}
+for(var a=0;a<N;a++)for(var b=a+1;b<N;b++){var dx=pts[a][0]-pts[b][0],dy=pts[a][1]-pts[b][1],dz=pts[a][2]-pts[b][2];if(dx*dx+dy*dy+dz*dz<0.16)edges.push([a,b]);}
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;}size();addEventListener('resize',size);
+addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5);});
+function frame(){t+=reduced?0:0.0032;var ry=t+mx*1.1,rx=.42+my*.7,cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),R=Math.min(W,H)*.34,ox=W*.78,oy=H*.34,proj=[];
+x.clearRect(0,0,W,H);
+for(var i=0;i<N;i++){var p=pts[i],X=p[0]*cy+p[2]*sy,Z=-p[0]*sy+p[2]*cy,Y=p[1]*cx-Z*sx,Z2=p[1]*sx+Z*cx,s=900/(900+Z2*R);proj.push([ox+X*R*s,oy+Y*R*s,Z2,s]);}
+x.lineWidth=1;
+for(var e=0;e<edges.length;e++){var p1=proj[edges[e][0]],p2=proj[edges[e][1]],al=.05+Math.max(0,(p1[2]+1)/2)*.16;x.strokeStyle='rgba(85,217,255,'+al+')';x.beginPath();x.moveTo(p1[0],p1[1]);x.lineTo(p2[0],p2[1]);x.stroke();}
+for(var j=0;j<N;j++){var q=proj[j];x.fillStyle=q[2]>0.55?'rgba(67,217,154,.95)':'rgba(148,233,255,.55)';x.beginPath();x.arc(q[0],q[1],q[2]>0.55?2.2:1.3,0,6.283);x.fill();}
+requestAnimationFrame(frame);}frame();})();
+/* 3D tilt cards */
+if(!reduced&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.tilt').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateX('+(-py*9)+'deg) rotateY('+(px*11)+'deg) translateY(-4px)';});el.addEventListener('pointerleave',function(){el.style.transform='';});});}
+/* Reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+/* Animated counters */
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||'',start=null;if(reduced){el.textContent=end.toLocaleString('en-GB')+suf;return;}function tick(ts){if(!start)start=ts;var p=Math.min((ts-start)/1400,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString('en-GB')+suf;if(p<1)requestAnimationFrame(tick);}requestAnimationFrame(tick);});},{threshold:.5});document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
 </script>
 </body>
 </html>
